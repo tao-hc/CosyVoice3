@@ -1,0 +1,19 @@
+{
+    "KBHit":false,
+    "binFileName":"te_fused_op_mul_exp_236543f186127af45ced654f94dd377b791e2c6e45c6a1516012a881ae01b44f",
+    "binFileSuffix":".o",
+    "blockDim":1,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_fused_op_mul_exp_236543f186127af45ced654f94dd377b791e2c6e45c6a1516012a881ae01b44f__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[],
+    "opParaSize":0,
+    "parameters":[
+        null,
+        null,
+        null
+    ],
+    "sha256":"ef3bc9b2ec179ab7299c982947bc95cb255d20586d8f29a095ea4ff3046720e6"
+}
